@@ -182,3 +182,12 @@ chance of detecting an EDR page scan but also increase overall latency.
 | Windows 10 1803+ | Yes | VmPageDirtyStateInformation (class 0x3) may return STATUS_INVALID_INFO_CLASS on some builds; tamper detection degrades gracefully, execution proceeds |
 | Windows 10 < 1803 | No | VmRemoveFromWorkingSetInformation (class 0x7) not available |
 | x86 (32-bit) | No | x64 only |
+
+
+## Disclaimer
+
+This tool is provided for authorized red-team engagements and security research only. Unauthorized use against systems you do not own or have explicit written permission to test is prohibited. The author assumes no responsibility for misuse or damage caused by this software.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
