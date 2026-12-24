@@ -6,7 +6,7 @@
   "original_author": "Kazuma Matsumoto",
   "repo_url": "https://github.com/y637F9QQ2x/ws-cloak",
   "help": "Working set cloaking for local shellcode execution via undocumented NtSetInformationVirtualMemory classes.",
-  "long_help": "Chains three undocumented NtSetInformationVirtualMemory information classes (VmPagePriorityInformation, VmRemoveFromWorkingSetInformation, VmPageDirtyStateInformation) to evict shellcode pages from the process working set, arm a tamper-detection tripwire against EDR page scans, and execute via thread pool callback.\n\nArguments:\n  shellcode  file   Raw x64 shellcode bytes\n  sleep      int    Sleep duration in seconds (optional, default 5)\n\nUsage:\n  ws-cloak /path/to/beacon.bin 10\n\nETW-TI footprint: 2 events (ALLOCVM_LOCAL, PROTECTEXECVM_LOCAL). The novel working-set cloaking chain (steps 4-10) generates zero additional events.\n\nRequires Windows 10 1803+ or Windows 11. x64 only.",
+  "long_help": "Chains three undocumented NtSetInformationVirtualMemory information classes (VmPagePriorityInformation, VmRemoveFromWorkingSetInformation, VmPageDirtyStateInformation) to evict shellcode pages from the process working set, arm a tamper-detection tripwire against EDR page scans, and execute via thread pool callback.\n\nArguments:\n  shellcode  file   Raw x64 shellcode bytes\n  sleep      int    Sleep duration in seconds (optional, default 5)\n\nUsage:\n  ws-cloak /path/to/beacon.bin 10\n\nETW-TI footprint: 2 events (ALLOCVM_LOCAL, PROTECTEXECVM_LOCAL). The working-set cloaking chain (steps 4-10) generates zero additional events.\n\nRequires Windows 10 1803+ or Windows 11. x64 only.",
   "entrypoint": "go",
   "depends_on": "coff-loader",
   "init": "",
