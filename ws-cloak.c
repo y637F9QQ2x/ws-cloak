@@ -2,7 +2,7 @@
  * ws-cloak.c -- Working set cloaking for local shellcode execution.
  *
  * Novel primitive chain discovered through original reverse engineering on
- * Windows 11 Pro Build 26300 (ntoskrnl.exe, BN MCP):
+ * Windows 11 Pro Build 26300 (ntoskrnl.exe):
  *
  *   1. NtAllocateVirtualMemory (RW) -> write shellcode ->
  *      NtProtectVirtualMemory (RX)   -- standard W^X compliant staging.
